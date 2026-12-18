@@ -9,9 +9,9 @@ private link. Choose who can open it, update it without changing the link, and s
 
 | Where                              | How                                                                                                                                                                          |
 | ---------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Claude (chat, Cowork, Claude Code) | Add Linkwoven from the connectors and plugins directory, or in Claude Code: `/plugin marketplace add valentin7/linkwoven-plugins` then `/plugin install linkwoven@linkwoven` |
+| Claude (chat, Cowork, Claude Code) | Add Linkwoven from the connectors and plugins directory, or in Claude Code: `/plugin marketplace add Linkwoven/linkwoven-plugins` then `/plugin install linkwoven@linkwoven` |
 | ChatGPT and Codex                  | Add Linkwoven from the plugin directory                                                                                                                                      |
-| Gemini CLI                         | `gemini extensions install https://github.com/valentin7/linkwoven-plugins`                                                                                                   |
+| Gemini CLI                         | `gemini extensions install https://github.com/Linkwoven/linkwoven-plugins`                                                                                                   |
 | Grok Build                         | `/marketplace`, then install `linkwoven`                                                                                                                                     |
 | Any MCP client                     | Remote server `https://api.linkwoven.com/mcp` (OAuth), or local `npx -y linkwoven mcp`                                                                                       |
 

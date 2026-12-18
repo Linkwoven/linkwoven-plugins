@@ -8,7 +8,7 @@
     "url": "https://linkwoven.com"
   },
   "homepage": "https://linkwoven.com/docs/agents",
-  "repository": "https://github.com/valentin7/linkwoven-plugins",
+  "repository": "https://github.com/Linkwoven/linkwoven-plugins",
   "license": "MIT",
   "keywords": ["share", "documents", "html", "private link", "data room", "analytics"]
 }
