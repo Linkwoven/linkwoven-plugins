@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "linkwoven": {
+      "command": "npx",
+      "args": ["-y", "linkwoven", "mcp"]
+    }
+  }
+}

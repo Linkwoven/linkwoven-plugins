@@ -1,0 +1,14 @@
+{
+  "name": "linkwoven",
+  "description": "Share HTML reports, decks, PDFs and Markdown by private link, update them in place, invite people and see who viewed them.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Linkwoven",
+    "email": "support@linkwoven.com",
+    "url": "https://linkwoven.com"
+  },
+  "homepage": "https://linkwoven.com/docs/agents",
+  "repository": "https://github.com/valentin7/linkwoven-plugins",
+  "license": "MIT",
+  "keywords": ["share", "documents", "html", "private link", "data room", "analytics"]
+}

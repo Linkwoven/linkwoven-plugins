@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "linkwoven": {
+      "type": "http",
+      "url": "https://api.linkwoven.com/mcp"
+    }
+  }
+}

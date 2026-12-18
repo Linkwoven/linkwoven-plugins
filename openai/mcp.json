@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "linkwoven": {
+      "type": "streamable-http",
+      "url": "https://api.linkwoven.com/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://app.linkwoven.com/oauth/authorize",
+            "tokenUrl": "https://api.linkwoven.com/oauth/token",
+            "registrationUrl": "https://api.linkwoven.com/oauth/register",
+            "client": { "mode": "dcr" }
+          }
+        }
+      }
+    }
+  }
+}

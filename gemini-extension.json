@@ -1,0 +1,11 @@
+{
+  "name": "linkwoven",
+  "version": "0.1.0",
+  "description": "Share HTML reports, decks, PDFs and Markdown by private link and see who viewed them.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "linkwoven": {
+      "httpUrl": "https://api.linkwoven.com/mcp"
+    }
+  }
+}

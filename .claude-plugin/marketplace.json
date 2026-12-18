@@ -1,0 +1,17 @@
+{
+  "name": "linkwoven",
+  "owner": {
+    "name": "Linkwoven",
+    "email": "support@linkwoven.com"
+  },
+  "metadata": {
+    "description": "Linkwoven: share documents by private link from Claude and see who viewed them."
+  },
+  "plugins": [
+    {
+      "name": "linkwoven",
+      "source": "./claude",
+      "description": "Share HTML reports, decks, PDFs and Markdown by private link, update them in place, invite people and see who viewed them."
+    }
+  ]
+}
