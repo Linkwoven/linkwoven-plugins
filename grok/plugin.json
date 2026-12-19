@@ -1,6 +1,6 @@
 {
   "name": "linkwoven",
-  "description": "Share HTML reports, decks, PDFs and Markdown by private link, update them in place, invite people and see who viewed them.",
+  "description": "Publish HTML docs, pitch decks, data rooms and AI artifacts as private links. Choose who can open them, and see who did.",
   "version": "0.1.0",
   "author": { "name": "Linkwoven", "email": "support@linkwoven.com" },
   "homepage": "https://linkwoven.com/docs/agents",

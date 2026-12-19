@@ -1,7 +1,7 @@
 {
   "name": "linkwoven",
   "version": "0.1.0",
-  "description": "Share HTML reports, decks, PDFs and Markdown by private link, update them in place, invite people and see who viewed them.",
+  "description": "Publish HTML docs, pitch decks, data rooms and AI artifacts as private links. Choose who can open them, and see who did.",
   "author": {
     "name": "Linkwoven",
     "email": "support@linkwoven.com",
@@ -12,15 +12,15 @@
     "com.openai": {
       "interface": {
         "displayName": "Linkwoven",
-        "shortDescription": "Share docs by private link",
-        "longDescription": "Publish an HTML report, deck, dashboard, PDF or Markdown document from the conversation and get a private link. Choose who can open it (verified email, invited people, a password or a company domain), update it later without changing the link, and see who opened it and how far they read. Links are private by default; you can turn any of them off at any time.",
+        "shortDescription": "Share AI docs, see who viewed",
+        "longDescription": "Turn the HTML docs, pitch decks, reports and artifacts you make with AI into a private link, straight from the conversation, or group them into a data room. Choose who can open it (verified email, invited people, a password or a company domain), update it later without changing the link, and see who opened it and how far they read. Links are private by default; you can turn any of them off at any time.",
         "developerName": "Linkwoven",
         "category": "Productivity",
         "websiteURL": "https://linkwoven.com",
         "supportURL": "https://linkwoven.com/support",
         "privacyPolicyURL": "https://linkwoven.com/legal/privacy",
         "termsOfServiceURL": "https://linkwoven.com/legal/terms",
-        "defaultPrompt": "Share this report privately with dana@example.com and tell me when she opens it.",
+        "defaultPrompt": "Turn this pitch deck into a private link for dana@example.com, then show me who opened it.",
         "composerIcon": "./assets/icon.png",
         "logo": "./assets/icon.png"
       }

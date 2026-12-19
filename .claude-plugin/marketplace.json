@@ -5,13 +5,13 @@
     "email": "support@linkwoven.com"
   },
   "metadata": {
-    "description": "Linkwoven: share documents by private link from Claude and see who viewed them."
+    "description": "Linkwoven: publish HTML docs, decks and data rooms from Claude as private links and see who viewed them."
   },
   "plugins": [
     {
       "name": "linkwoven",
       "source": "./claude",
-      "description": "Share HTML reports, decks, PDFs and Markdown by private link, update them in place, invite people and see who viewed them."
+      "description": "Publish HTML docs, pitch decks, data rooms and AI artifacts as private links. Choose who can open them, and see who did."
     }
   ]
 }
